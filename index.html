@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Society — End-Term Exam Prep</title>
+  <!-- external stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- google fonts (same as original) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lato:wght@300;400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="prog"></div>
+
+<header>
+  <div class="header-tricolor"></div>
+  <div class="header-inner">
+    <div class="logo">🇮🇳 <span>Indian</span> Society</div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="search-inp" type="text" placeholder="Search topics..." id="srch" oninput="doSearch(this.value)">
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-btn active" onclick="showTab('all',this)">📚 All</button>
+      <button class="nav-btn" onclick="showTab('s2',this)">2 Mark Answers</button>
+      <button class="nav-btn" onclick="showTab('s4',this)">4 Mark Answers</button>
+      <button class="nav-btn" onclick="showTab('s8',this)">8 Mark Answers</button>
+      <button class="nav-btn" onclick="showTab('chapters',this)">📖 Chapter Topics</button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-badge">✨ End-Term Examination Suggestions</div>
+  <h1>Indian Society<br><span>Complete Exam Guide</span></h1>
+  <p>All suggested questions answered in easy words — 2 mark, 4 mark, 8 mark answers + chapter-wise topic discussions</p>
+  <div class="hero-stats">
+    <div class="stat-box"><span class="stat-num">11</span><span class="stat-lbl">2-Mark Questions</span></div>
+    <div class="stat-box"><span class="stat-num">8</span><span class="stat-lbl">4-Mark Questions</span></div>
+    <div class="stat-box"><span class="stat-num">5</span><span class="stat-lbl">8-Mark Questions</span></div>
+    <div class="stat-box"><span class="stat-num">6</span><span class="stat-lbl">Chapter Topics</span></div>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- ========== 2 MARK ANSWERS SECTION ========== -->
+<div class="section-view active" id="s2">
+  <div class="sec-heading">
+    <h2>📝 2-Mark Questions — Short Definitions</h2>
+    <span class="mark-badge badge-2">2 Marks Each</span>
+    <p>Write 2–3 sentences. Clear definition + one key feature.</p>
+  </div>
+  <div class="q-grid">
+
+    <!-- Q1: Kinship -->
+    <div class="q-card" data-topic="kinship definition">
+      <div class="q-card-head">
+        <div class="q-num num-green">1</div>
+        <div class="q-title">What is Kinship?</div>
+      </div>
+      <div class="q-card-body">
+        <div class="ans-def">Kinship refers to the network of social relationships based on blood (consanguinity), marriage (affinity), or adoption that connects individuals in a society.</div>
+        <ul class="points"><li>It forms the <strong>basic unit of social organisation</strong> in Indian society.</li><li>Includes family, relatives, clans and lineage groups.</li><li>Regulates marriage, inheritance and social obligations.</li></ul>
+        <div class="tip-green tip-box">💡 <span><strong>Remember:</strong> Kinship = Blood + Marriage + Adoption relationships.</span></div>
+      </div>
+    </div>
+
+    <!-- Q2: Caste -->
+    <div class="q-card" data-topic="caste definition">
+      <div class="q-card-head"><div class="q-num num-saffron">2</div><div class="q-title">What is Caste?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Caste is a hereditary, endogamous (marrying within the group), hierarchically arranged social group in which a person is born and which determines their social status, occupation, and social interactions.</div>
+        <ul class="points"><li>Based on <strong>birth</strong> — cannot be changed by effort or achievement.</li><li>Associated with specific occupations (e.g., Brahmin = priests, Vaishya = traders).</li><li>Governed by rules of purity and pollution.</li><li>Rooted in the Hindu <strong>Varna system</strong> — Brahmin, Kshatriya, Vaishya, Shudra.</li></ul>
+        <div class="tip-saffron tip-box">📌 <span><strong>Key word:</strong> Ascribed status — you are born into caste, you don't achieve it.</span></div>
+      </div>
+    </div>
+
+    <!-- Q3: Class -->
+    <div class="q-card" data-topic="class social definition">
+      <div class="q-card-head"><div class="q-num num-green">3</div><div class="q-title">What is Class?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Social class is a group of people who share similar economic position, income, wealth, education, and lifestyle in a society. Unlike caste, it is based on achievement, not birth.</div>
+        <ul class="points"><li><strong>Upper class</strong>: Wealthy, business owners, industrialists.</li><li><strong>Middle class</strong>: Educated professionals, government employees.</li><li><strong>Lower class</strong>: Daily wage workers, poor, marginalised.</li><li>Class is an <strong>achieved status</strong> — can change with education and hard work.</li></ul>
+        <div class="tip-green tip-box">💡 <span><strong>Difference:</strong> Caste = birth (ascribed). Class = achievement (achieved).</span></div>
+      </div>
+    </div>
+
+    <!-- Q4: Social Mobility -->
+    <div class="q-card" data-topic="social mobility definition">
+      <div class="q-card-head"><div class="q-num num-gold">4</div><div class="q-title">What is Social Mobility?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Social mobility is the movement of individuals, families or groups from one social position to another in a social hierarchy — either upward, downward, or horizontal.</div>
+        <ul class="points"><li><strong>Upward mobility</strong>: Moving to a higher social status (e.g., poor person becoming rich).</li><li><strong>Downward mobility</strong>: Moving to a lower social status.</li><li><strong>Horizontal mobility</strong>: Changing position without status change.</li><li>Examples: Sanskritisation, Westernisation, education, economic progress.</li></ul>
+        <div class="tip-gold tip-box">⭐ <span><strong>2-mark tip:</strong> Social mobility = change in social position/status in society.</span></div>
+      </div>
+    </div>
+
+    <!-- Q5: Social Change -->
+    <div class="q-card" data-topic="social change definition">
+      <div class="q-card-head"><div class="q-num num-saffron">5</div><div class="q-title">What is Social Change?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Social change refers to significant alterations over time in the behaviour patterns, cultural values, norms, and structure of society.</div>
+        <ul class="points"><li>It is <strong>universal</strong> — all societies change over time.</li><li>Can be planned (government policies) or unplanned (natural disasters).</li><li>Agents of change: Education, technology, religion, media, industrialisation.</li><li>Examples: Abolition of Sati, women's education, urbanisation.</li></ul>
+        <div class="tip-saffron tip-box">📌 <span>Social change = transformation in social structure, values, and institutions over time.</span></div>
+      </div>
+    </div>
+
+    <!-- Q6: Sanskritisation -->
+    <div class="q-card" data-topic="sanskritisation definition">
+      <div class="q-card-head"><div class="q-num num-green">6</div><div class="q-title">What is Sanskritisation?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Sanskritisation is the process by which a lower caste or tribe adopts the customs, rituals, ideology, and lifestyle of a higher caste (especially Brahmin/twice-born castes) in order to improve their social status.</div>
+        <ul class="points"><li>Coined by sociologist <strong>M.N. Srinivas</strong> (1952) in his study of the Coorgs of Karnataka.</li><li>Involves adopting vegetarianism, giving up liquor, wearing sacred thread.</li><li>A process of <strong>upward social mobility</strong> within the caste system.</li><li>Claim to higher varna status over one or two generations.</li></ul>
+        <div class="tip-green tip-box">💡 <span><strong>Key:</strong> Lower caste → copies upper caste customs → claims higher status = Sanskritisation.</span></div>
+      </div>
+    </div>
+
+    <!-- Q7: Westernisation -->
+    <div class="q-card" data-topic="westernisation definition">
+      <div class="q-card-head"><div class="q-num num-gold">7</div><div class="q-title">What is Westernisation?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Westernisation refers to the adoption of Western values, customs, lifestyles, technology, and institutions by non-Western societies due to the influence of Western (especially British) culture.</div>
+        <ul class="points"><li>Coined by <strong>M.N. Srinivas</strong> to describe changes in India during British rule.</li><li>Includes adoption of English language, modern education, dress, food habits.</li><li>Brought changes in law, administration, science, technology.</li><li>Led to social reforms: abolition of Sati, widow remarriage, women's education.</li></ul>
+        <div class="tip-gold tip-box">⭐ <span><strong>Key:</strong> Adopting Western culture, values, dress, education, science = Westernisation.</span></div>
+      </div>
+    </div>
+
+    <!-- Q8: Modernisation -->
+    <div class="q-card" data-topic="modernisation definition">
+      <div class="q-card-head"><div class="q-num num-saffron">8</div><div class="q-title">What is Modernisation?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Modernisation is the process of transformation from a traditional or pre-modern society to a modern industrial society involving changes in values, institutions, economy, technology, and social organisation.</div>
+        <ul class="points"><li>Features: Industrialisation, urbanisation, scientific rationality, democracy, secularism.</li><li>Involves <strong>rational thinking</strong> replacing superstition and religious dogma.</li><li>Leads to growth in education, technology, medical facilities.</li><li>Brings equality of opportunity regardless of caste, gender, religion.</li></ul>
+        <div class="tip-blue tip-box">📘 <span><strong>Note:</strong> Westernisation ≠ Modernisation. You can modernise without adopting Western culture.</span></div>
+      </div>
+    </div>
+
+    <!-- Q9: Urbanisation -->
+    <div class="q-card" data-topic="urbanisation definition">
+      <div class="q-card-head"><div class="q-num num-green">9</div><div class="q-title">What is Urbanisation?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Urbanisation is the process by which an increasing proportion of a population migrates from rural areas to urban areas (towns and cities), accompanied by changes in lifestyle, occupation, and social structures.</div>
+        <ul class="points"><li>Driven by industrialisation, employment opportunities, better education.</li><li>India's urban population grew from <strong>17% (1951) to 35%+ (2021)</strong>.</li><li>Creates new social patterns, weakens caste and joint family.</li><li>Leads to both development and new social problems.</li></ul>
+        <div class="tip-saffron tip-box">📌 <span>Urbanisation = rural-to-urban migration + city growth + social transformation.</span></div>
+      </div>
+    </div>
+
+    <!-- Q10: Globalisation -->
+    <div class="q-card" data-topic="globalisation definition">
+      <div class="q-card-head"><div class="q-num num-gold">10</div><div class="q-title">What is Globalisation?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Globalisation is the process of increasing interconnection and interdependence among countries through trade, communication, technology, culture, and migration, leading to a more integrated world economy and society.</div>
+        <ul class="points"><li>Began with India's economic liberalisation in <strong>1991 (LPG — Liberalisation, Privatisation, Globalisation)</strong>.</li><li>Brings foreign investment, MNCs, global culture, technology transfer.</li><li>Connects India to world markets, information, ideas.</li><li>Has both positive (growth, jobs) and negative (cultural erosion, inequality) impacts.</li></ul>
+        <div class="tip-gold tip-box">⭐ <span><strong>Key year:</strong> 1991 — India opened its economy to globalisation.</span></div>
+      </div>
+    </div>
+
+    <!-- Q11: Poverty -->
+    <div class="q-card" data-topic="poverty definition">
+      <div class="q-card-head"><div class="q-num num-saffron">11</div><div class="q-title">What is Poverty?</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Poverty is the condition in which individuals or groups lack sufficient income, resources, and basic necessities — such as food, shelter, clothing, healthcare, and education — needed for a minimum standard of living.</div>
+        <ul class="points"><li><strong>Absolute poverty</strong>: Inability to meet basic survival needs.</li><li><strong>Relative poverty</strong>: Being poor compared to others in the same society.</li><li>India's poverty line is defined by <strong>per capita monthly expenditure</strong>.</li><li>About 21% of Indians live below the poverty line (World Bank estimates).</li></ul>
+        <div class="tip-green tip-box">💡 <span>Poverty = lack of basic necessities for a dignified life.</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== 4 MARK ANSWERS SECTION ========== -->
+<div class="section-view active" id="s4">
+  <div class="sec-heading">
+    <h2>📋 4-Mark Questions — Brief Explanations</h2>
+    <span class="mark-badge badge-4">4 Marks Each</span>
+    <p>Write 6–8 points or 2 short paragraphs with causes, examples, or impacts.</p>
+  </div>
+  <div class="q-grid two">
+
+    <div class="q-card" data-topic="caste class causes">
+      <div class="q-card-head"><div class="q-num num-saffron">1</div><div class="q-title">Causes of Caste and Class</div></div>
+      <div class="q-card-body">
+        <div class="sub-head">🔴 Causes of Caste System</div>
+        <ul class="points"><li><strong>Religious basis:</strong> Rooted in Hindu scriptures — Varna system divides society.</li><li><strong>Division of labour:</strong> Each caste assigned hereditary occupation.</li><li><strong>Endogamy:</strong> Marriage only within caste preserved purity.</li><li><strong>Rules of purity &amp; pollution:</strong> Social distance maintained.</li><li><strong>Hereditary transmission:</strong> Status inherited from parents.</li></ul>
+        <div class="divider"></div>
+        <div class="sub-head green">🟢 Causes of Class System</div>
+        <ul class="points green-dot"><li><strong>Economic inequality:</strong> differences in wealth.</li><li><strong>Industrialisation:</strong> created capitalists and workers.</li><li><strong>Education:</strong> determines job and income.</li><li><strong>Colonialism:</strong> created new economic classes.</li><li><strong>Occupation:</strong> white-collar vs blue-collar.</li></ul>
+        <div class="tip-blue tip-box">📘 <span><strong>Key difference:</strong> Caste = birth-based, rigid. Class = wealth-based, flexible.</span></div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="sanskritisation social mobility">
+      <div class="q-card-head"><div class="q-num num-green">2</div><div class="q-title">Sanskritisation as a Process of Social Mobility</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Sanskritisation (coined by M.N. Srinivas) is the process where a lower caste changes customs, rituals, and lifestyle in the direction of a higher caste to claim higher status.</div>
+        <div class="sub-head">📌 How it Works as Social Mobility</div>
+        <ul class="points"><li><strong>Imitation:</strong> lower castes adopt vegetarianism, give up alcohol, wear sacred thread.</li><li><strong>Claim to higher status:</strong> after 1–2 generations, group claims higher position.</li><li><strong>Upward mobility within system:</strong> but remains inside caste hierarchy.</li><li><strong>Reference group:</strong> upper castes as model to imitate.</li></ul>
+        <div class="sub-head">📋 Examples</div>
+        <ul class="points"><li>Coorgs of Karnataka — gave up meat eating.</li><li>Nadars of Tamil Nadu — adopted Kshatriya customs.</li><li>Scheduled caste groups adopting sacred thread ceremony.</li></ul>
+        <div class="tip-saffron tip-box">⚠️ <span><strong>Limitation:</strong> Sanskritisation does not challenge the caste system — only moves within it.</span></div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="westernisation social mobility social change">
+      <div class="q-card-head"><div class="q-num num-gold">3</div><div class="q-title">Westernisation as Social Mobility / Social Change</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Westernisation, coined by M.N. Srinivas, refers to changes brought in Indian society through British rule — in technology, institutions, ideology, values, lifestyle, and laws.</div>
+        <div class="sub-head">🔄 Westernisation as Social Change</div>
+        <ul class="points"><li><strong>Education:</strong> English education created educated middle class.</li><li><strong>Legal reforms:</strong> Abolition of Sati (1829), Widow Remarriage Act.</li><li><strong>Women's rights:</strong> Women got education, voting rights, employment.</li><li><strong>Rational thinking:</strong> science and reason replaced superstition.</li></ul>
+        <div class="sub-head">📈 Westernisation as Social Mobility</div>
+        <ul class="points green-dot"><li>English education enabled lower/middle castes to get government jobs → upward mobility.</li><li>New professions emerged outside caste-based occupations.</li><li>Challenged caste hierarchy — merit began to matter more.</li></ul>
+        <div class="tip-blue tip-box">📘 <span><strong>Levels:</strong> Primary (technology) | Secondary (customs) | Tertiary (values).</span></div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="urbanisation social change positive negative">
+      <div class="q-card-head"><div class="q-num num-saffron">4</div><div class="q-title">Urbanisation as Social Change: Positive &amp; Negative Impacts</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Urbanisation transforms people's lives — work, family, values, identity — when moving from villages to cities.</div>
+        <div class="sub-head">✅ Positive Impacts</div>
+        <ul class="points green-dot"><li>Employment, better education & healthcare, social equality, women's empowerment, modern lifestyle.</li></ul>
+        <div class="sub-head red">❌ Negative Impacts</div>
+        <ul class="points"><li>Slums & overcrowding, social isolation, pollution, crime, weakening of joint family.</li></ul>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="kinship importance indian society">
+      <div class="q-card-head"><div class="q-num num-green">5</div><div class="q-title">Kinship and its Importance in Indian Society</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Kinship is the network based on blood, marriage or adoption. In India, kinship is the foundation of social organisation.</div>
+        <ul class="points"><li><strong>Regulates marriage</strong> — exogamy/endogamy.</li><li><strong>Inheritance & property</strong> rights.</li><li><strong>Social security</strong> — kin support.</li><li><strong>Social identity</strong> — gotra, clan, caste.</li><li><strong>Economic cooperation</strong> in farming, business.</li><li><strong>Political influence</strong> — caste-based kin groups.</li></ul>
+        <div class="tip-green tip-box">💡 <span>In India, kinship shapes politics, economics, marriage, and identity.</span></div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="globalisation social change positive negative india">
+      <div class="q-card-head"><div class="q-num num-gold">6</div><div class="q-title">Globalisation as Social Change: Positive &amp; Negative Impacts in India</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Globalisation after 1991 brought massive social changes — transforming economy, culture, technology.</div>
+        <div class="sub-head">✅ Positive Impacts</div>
+        <ul class="points green-dot"><li>Economic growth, FDI, IT boom, employment, technology transfer, global cultural exchange.</li></ul>
+        <div class="sub-head red">❌ Negative Impacts</div>
+        <ul class="points"><li>Cultural erosion, rising inequality, farmer distress, consumerism, unemployment in local industries.</li></ul>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="poverty causes india">
+      <div class="q-card-head"><div class="q-num num-saffron">7</div><div class="q-title">Poverty and its Causes in India</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Poverty is inability to meet basic needs — food, shelter, health, education.</div>
+        <div class="sub-head">🔍 Causes of Poverty in India</div>
+        <ul class="points"><li>Colonial legacy, overpopulation, unemployment, illiteracy, caste discrimination, agrarian problems, corruption, social inequality.</li></ul>
+        <div class="tip-saffron tip-box">📌 <span><strong>Government measures:</strong> MGNREGA, PM-KISAN, PDS, PM Awas Yojana.</span></div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="urbanisation causes positive negative impacts">
+      <div class="q-card-head"><div class="q-num num-green">8</div><div class="q-title">Urbanisation: Its Causes and Positive &amp; Negative Impacts</div></div>
+      <div class="q-card-body">
+        <div class="sub-head">🔍 Causes of Urbanisation</div>
+        <ul class="points"><li>Industrialisation, employment, education, healthcare, rural poverty, transport development.</li></ul>
+        <div class="sub-head">✅ Positive Impacts</div>
+        <ul class="points green-dot"><li>Economic growth, women's empowerment, weaker caste barriers, modern facilities.</li></ul>
+        <div class="sub-head red">❌ Negative Impacts</div>
+        <ul class="points"><li>Slums, traffic, pollution, crime, family breakdown, housing shortage.</li></ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== 8 MARK ANSWERS SECTION ========== -->
+<div class="section-view active" id="s8">
+  <div class="sec-heading">
+    <h2>📜 8-Mark Questions — Detailed Answers</h2>
+    <span class="mark-badge badge-8">8 Marks Each</span>
+    <p>Write in detail — 12–15 points, use headings, give examples. Cover all aspects.</p>
+  </div>
+  <div class="q-grid wide">
+
+    <div class="q-card" data-topic="social mobility processes sanskritisation westernisation">
+      <div class="q-card-head"><div class="q-num num-gold">1</div><div class="q-title">Social Mobility — Its Processes, Sanskritisation &amp; Westernisation as Examples</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Social mobility refers to movement of individuals or groups from one social position to another.</div>
+        <div class="sub-head">📊 Types of Social Mobility</div>
+        <table class="cmp-table"><tr><th>Type</th><th>Meaning</th><th>Example</th></tr><tr><td>Vertical Upward</td><td>Higher status</td><td>Farmer's son becomes IAS officer</td></tr><tr><td>Vertical Downward</td><td>Lower status</td><td>Businessman bankrupt</td></tr><tr><td>Horizontal</td><td>Same level</td><td>Teacher becomes principal</td></tr><tr><td>Intergenerational</td><td>Between generations</td><td>Labourer → doctor</td></tr></table>
+        <div class="sub-head">🔶 Sanskritisation & Social Mobility</div>
+        <ul><li>Lower castes adopt upper caste customs => claim higher status within caste hierarchy. Examples: Coorgs, Nadars.</li><li>Limitation: works within, does not abolish caste system.</li></ul>
+        <div class="sub-head">🔷 Westernisation & Social Mobility</div>
+        <ul><li>English education, new occupations (law, medicine), legal reforms, challenges caste system, enables mobility beyond caste. Example: Dr. B.R. Ambedkar.</li></ul>
+        <div class="tip-gold tip-box">⭐ <span><strong>Conclusion:</strong> Both processes drive social mobility; Sanskritisation works within caste, Westernisation transcends it.</span></div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="social issues women indian society">
+      <div class="q-card-head"><div class="q-num num-saffron">2</div><div class="q-title">Social Issues Faced by Women in Indian Society</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Women in India face deep-rooted challenges: patriarchy, dowry, domestic violence, female foeticide, child marriage, sexual harassment, lack of education, caste-based discrimination.</div>
+        <ul><li><strong>Gender discrimination & patriarchy:</strong> male dominance, subordination.</li><li><strong>Dowry system & deaths:</strong> illegal but prevalent.</li><li><strong>Domestic violence:</strong> physical, emotional abuse.</li><li><strong>Female foeticide & infanticide:</strong> skewed sex ratio (940/1000).</li><li><strong>Child marriage:</strong> highest number of child brides.</li><li><strong>Sexual harassment & rape:</strong> Nirbhaya case, MeToo movement.</li><li><strong>Lack of education/employment:</strong> low female literacy (65.46%), glass ceiling.</li><li><strong>Caste-based discrimination:</strong> double burden for Dalit/tribal women.</li></ul>
+        <div class="sub-head green">✅ Government Measures</div>
+        <ul><li>Constitutional equality (Art.14,15,16), Beti Bachao Beti Padhao, POSH Act, 33% reservation in Panchayats.</li></ul>
+        <div class="tip-green tip-box">💡 True gender equality requires changing social attitudes and cultural norms.</div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="modernisation indian society importance positive negative">
+      <div class="q-card-head"><div class="q-num num-green">3</div><div class="q-title">Indian Society as a Modernised Society: Importance, Positive &amp; Negative Effects</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Modernisation transforms traditional society into modern one via industrialisation, urbanisation, rational thinking, secularism, democracy, science.</div>
+        <div class="sub-head">🌟 Importance</div>
+        <ul><li>Economic growth, social equality, higher living standards, democratic strength, scientific mindset.</li></ul>
+        <div class="sub-head">✅ Positive Effects</div>
+        <ul><li>Literacy 18%→77%, women's empowerment, decline of untouchability, healthcare (life expectancy 32→70 years), technological advancement (ISRO, IT), social reforms.</li></ul>
+        <div class="sub-head red">❌ Negative Effects</div>
+        <ul><li>Cultural erosion, social disorganisation, environmental degradation, rising inequality, consumerism, alienation, marginalisation of tribals.</li></ul>
+        <div class="tip-gold tip-box">⭐ Inclusive modernisation must preserve cultural heritage while embracing progress.</div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="kinship nature types features importance">
+      <div class="q-card-head"><div class="q-num num-gold">4</div><div class="q-title">Kinship: Its Nature, Types, Features, and Importance</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Kinship = network of relationships by blood, marriage, or adoption — fundamental to Indian social organisation.</div>
+        <div class="sub-head">🔸 Nature</div>
+        <ul><li>Universal, social bond, rule-regulated, identity basis, dynamic.</li></ul>
+        <div class="sub-head">📊 Types</div>
+        <ul><li>Consanguineal, affinal, fictive, primary, secondary, tertiary.</li></ul>
+        <div class="sub-head">📋 Key Features</div>
+        <ul><li>Descent: patrilineal (dominant), matrilineal (Khasis, Nairs). Endogamy/exogamy, residence rules (patrilocal), kinship terminology.</li></ul>
+        <div class="sub-head green">🌟 Importance</div>
+        <ul><li>Social control, marriage regulation, economic function (inheritance), emotional support, socialisation, political function (caste vote banks), religious rites, social identity.</li></ul>
+        <div class="tip-green tip-box">💡 Kinship remains backbone of Indian society — even with modernisation.</div>
+      </div>
+    </div>
+
+    <div class="q-card" data-topic="urbanisation globalisation social change">
+      <div class="q-card-head"><div class="q-num num-saffron">5</div><div class="q-title">Urbanisation and Globalisation as Processes of Social Change</div></div>
+      <div class="q-card-body">
+        <div class="ans-def">Urbanisation and globalisation transform social structures, cultural values, economy, lifestyles.</div>
+        <div class="sub-head">🏙️ Urbanisation</div>
+        <ul><li>Causes: push (rural poverty, crop failure) & pull (jobs, education). Impacts: weakens caste, nuclear family growth, women's freedom, new classes, secularisation, also slums, crime, pollution.</li></ul>
+        <div class="sub-head">🌐 Globalisation</div>
+        <ul><li>1991 LPG reforms: economic transformation, IT boom, cultural Westernisation, new middle class, communication revolution, women's employment. Positive: growth, poverty reduction, technology; Negative: cultural erosion, inequality, farmer distress.</li></ul>
+        <div class="tip-saffron tip-box">📌 Urbanisation and globalisation break traditional hierarchies but create new challenges of inequality and cultural disruption.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== CHAPTER-WISE TOPICS ========== -->
+<div class="section-view active" id="chapters">
+  <div class="sec-heading">
+    <h2>📖 Chapter-wise Topic Discussion</h2>
+    <p>In-depth conceptual background for all exam topics — understand the roots and connections</p>
+  </div>
+
+  <div class="ch-section" data-topic="kinship chapter">
+    <div class="ch-section-head" onclick="toggleCh(this)">
+      <div class="ch-icon">👨‍👩‍👧‍👦</div>
+      <div style="flex:1"><h3>Chapter 1 — Kinship System in Indian Society</h3><p>Nature · Types · Rules · Descent · Marriage rules · Importance</p></div>
+      <div class="ch-toggle">▼</div>
+    </div>
+    <div class="ch-body">
+      <div class="q-grid two">
+        <div class="ch-topic"><h4>1.1 What is Kinship?</h4><p>Kinship = social relationships based on blood, marriage, or adoption. It regulates marriage, inheritance, identity, cooperation.</p></div>
+        <div class="ch-topic green"><h4>1.2 Types of Kinship Relations</h4><p>Primary, secondary, tertiary; consanguineal, affinal, fictive.</p></div>
+        <div class="ch-topic gold"><h4>1.3 Descent Systems</h4><p>Patrilineal (most common), matrilineal (Khasi, Nair), bilateral.</p></div>
+        <div class="ch-topic"><h4>1.4 Marriage Rules Related to Kinship</h4><p>Endogamy, exogamy, cross-cousin marriage (South India), sapinda prohibition (North).</p></div>
+        <div class="ch-topic green"><h4>1.5 Residence Patterns</h4><p>Patrilocal, matrilocal, bilocal, neolocal.</p></div>
+        <div class="ch-topic gold"><h4>1.6 Kinship Terminology</h4><p>Bifurcate merging (North India), descriptive (South India).</p></div>
+        <div class="ch-topic"><h4>1.7 Joint Family System</h4><p>Several generations sharing property/kitchen, patriarchal authority, weakening due to urbanisation.</p></div>
+        <div class="ch-topic green"><h4>1.8 Changing Kinship in Modern India</h4><p>Nuclear families, love marriages, women's careers, digital ties — yet kinship remains powerful.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ch-section" data-topic="caste class chapter">
+    <div class="ch-section-head" onclick="toggleCh(this)"><div class="ch-icon">⚖️</div><div style="flex:1"><h3>Chapter 2 — Caste and Class in Indian Society</h3><p>Varna system · Features of caste · Social class · Caste vs Class · Changes</p></div><div class="ch-toggle">▼</div></div>
+    <div class="ch-body"><div class="q-grid two"><div class="ch-topic"><h4>2.1 Caste System — Origin and Features</h4><p>Varna: Brahmin, Kshatriya, Vaishya, Shudra. Hereditary, endogamy, hierarchy, purity-pollution.</p></div><div class="ch-topic green"><h4>2.2 Jati — The Real Caste</h4><p>Thousands of birth groups, specific customs/occupations, governs social life.</p></div><div class="ch-topic gold"><h4>2.3 Causes of Caste System</h4><p>Religious sanction, occupational division, endogamy, purity rules, karma/dharma.</p></div><div class="ch-topic"><h4>2.4 Social Class — Features</h4><p>Achieved status, open system, based on wealth/occupation, social mobility.</p></div><div class="ch-topic green"><h4>2.5 Caste vs Class in India</h4><p>Caste: ascribed, closed, endogamous; Class: achieved, open, based on economy.</p></div><div class="ch-topic gold"><h4>2.6 Changes in Caste System</h4><p>Constitutional abolition, reservations, urbanisation, inter-caste marriages, dalit movements.</p></div></div></div>
+  </div>
+
+  <div class="ch-section" data-topic="social mobility sanskritisation westernisation chapter">
+    <div class="ch-section-head" onclick="toggleCh(this)"><div class="ch-icon">📈</div><div style="flex:1"><h3>Chapter 3 — Social Mobility: Sanskritisation &amp; Westernisation</h3><p>Social mobility · Types · Processes · M.N. Srinivas · Modernisation</p></div><div class="ch-toggle">▼</div></div>
+    <div class="ch-body"><div class="q-grid two"><div class="ch-topic"><h4>3.1 Social Mobility — Concept</h4><p>Movement across social positions; modernisation opens avenues.</p></div><div class="ch-topic green"><h4>3.2 Sanskritisation — M.N. Srinivas</h4><p>Lower caste adopts upper-caste customs to claim higher status; reference group = dominant caste; limits within caste system.</p></div><div class="ch-topic gold"><h4>3.3 Dominant Caste Theory</h4><p>Numerically large, land-owning, politically powerful castes (Jats, Patidars, Lingayats).</p></div><div class="ch-topic"><h4>3.4 Westernisation — Levels</h4><p>Primary (technology), secondary (dress/food), tertiary (values). Transcends caste.</p></div><div class="ch-topic green"><h4>3.5 Modernisation as Social Change</h4><p>Science, rationality, democracy, equal rights — from 1947 planning to IT revolution.</p></div><div class="ch-topic gold"><h4>3.6 Ambedkar and Counter-Mobility</h4><p>Rejected Sanskritisation; advocated education, political mobilisation, Buddhism to escape caste.</p></div></div></div>
+  </div>
+
+  <div class="ch-section" data-topic="urbanisation globalisation social change chapter">
+    <div class="ch-section-head" onclick="toggleCh(this)"><div class="ch-icon">🌐</div><div style="flex:1"><h3>Chapter 4 — Social Change: Urbanisation &amp; Globalisation</h3><p>Process of change · Urban India · LPG reforms · Cultural transformation</p></div><div class="ch-toggle">▼</div></div>
+    <div class="ch-body"><div class="q-grid two"><div class="ch-topic"><h4>4.1 Social Change — Key Theories</h4><p>Evolutionary, conflict (Marx), functionalist (Parsons), cyclical.</p></div><div class="ch-topic green"><h4>4.2 Urbanisation Statistics in India</h4><p>17% (1951) → 36% (2021), 53+ million-plus cities, 60% GDP from urban.</p></div><div class="ch-topic gold"><h4>4.3 Slums and Urban Poverty</h4><p>25% urban population in slums (Dharavi), government schemes: PM Awas Yojana.</p></div><div class="ch-topic"><h4>4.4 Globalisation — 1991 LPG Reforms</h4><p>Liberalisation, Privatisation, Globalisation under Rao & Manmohan Singh.</p></div><div class="ch-topic green"><h4>4.5 Impact on Indian Culture</h4><p>Western food, retail, entertainment; glocalisation but risk of homogenisation.</p></div><div class="ch-topic gold"><h4>4.6 IT Revolution and Globalisation</h4><p>Bangalore as Silicon Valley; IT exports $200bn; new middle class and “cyber coolie” debate.</p></div></div></div>
+  </div>
+
+  <div class="ch-section" data-topic="women social issues chapter">
+    <div class="ch-section-head" onclick="toggleCh(this)"><div class="ch-icon">👩</div><div style="flex:1"><h3>Chapter 5 — Women in Indian Society: Social Issues</h3><p>Patriarchy · Dowry · Violence · Empowerment · Constitutional rights · Women's movements</p></div><div class="ch-toggle">▼</div></div>
+    <div class="ch-body"><div class="q-grid two"><div class="ch-topic"><h4>5.1 Patriarchy in India</h4><p>Male-dominated system, son preference, purdah, religious & customary roots.</p></div><div class="ch-topic green"><h4>5.2 Constitutional Position of Women</h4><p>Art.14,15,16,21,39; 73rd/74th Amendment 33% reservation.</p></div><div class="ch-topic gold"><h4>5.3 Key Laws for Women's Protection</h4><p>Dowry Prohibition Act, Domestic Violence Act, POSH Act, Hindu Succession Act 2005.</p></div><div class="ch-topic"><h4>5.4 Women's Movements in India</h4><p>Raja Ram Mohan Roy, Phule, Chipko, Anti-Dowry, SEWA, MeToo.</p></div><div class="ch-topic green"><h4>5.5 Gender Statistics in India</h4><p>Sex ratio 940, female literacy 65.46%, low labour force participation, child sex ratio 918.</p></div><div class="ch-topic gold"><h4>5.6 Triple Burden on Women</h4><p>Reproductive + productive + community work; largely unpaid, excludes from formal economy.</p></div></div></div>
+  </div>
+
+  <div class="ch-section" data-topic="poverty chapter">
+    <div class="ch-section-head" onclick="toggleCh(this)"><div class="ch-icon">📊</div><div style="flex:1"><h3>Chapter 6 — Poverty in India</h3><p>Causes · Poverty line · Types · Government measures · Social dimensions</p></div><div class="ch-toggle">▼</div></div>
+    <div class="ch-body"><div class="q-grid two"><div class="ch-topic"><h4>6.1 Poverty — Dimensions</h4><p>Absolute, relative, multidimensional (MPI).</p></div><div class="ch-topic green"><h4>6.2 India's Poverty Line</h4><p>Tendulkar Committee, Rangarajan Committee, World Bank ~12% below $1.90/day.</p></div><div class="ch-topic gold"><h4>6.3 Social Dimensions of Poverty</h4><p>SCs (21.9%), STs (45.9%) high poverty, gender & rural-urban gaps.</p></div><div class="ch-topic"><h4>6.4 Government Poverty Alleviation Programmes</h4><p>MGNREGA, PDS, PM-KISAN, Ayushman Bharat, Ujjwala, NRLM.</p></div><div class="ch-topic green"><h4>6.5 Poverty and Social Inequality</h4><p>Gini coefficient 0.36, top 1% own 42% wealth, bottom 50% own 6.4%.</p></div><div class="ch-topic gold"><h4>6.6 Poverty Reduction — Progress &amp; Challenges</h4><p>Fell from 55% (1973) to ~20% (2020); COVID & climate risks; informal workforce (93%).</p></div></div></div>
+  </div>
+
+</div>
+</div>
+
+<button class="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
